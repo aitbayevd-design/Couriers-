@@ -205,14 +205,14 @@ const TARGET_ACCEPT = 90;
 const colors = ["#3B6FE0","#1F6B4C","#8A2E2E","#6B4A20","#5B3B8C","#2E7D7A","#8C2E63","#2E6B8C","#5C6B1F","#3D3B8C"];
 
 const data = [
-  { name:"Есенбек Ернар",      hours:44, delta:172, avgTime:64.6, accepted:2, declined:8 },
-  { name:"Ташимов Бауыржан",   hours:44, delta:172, avgTime:44.8, accepted:5, declined:2 },
-  { name:"Сарсенбаев Саят",    hours:0,  delta:216, avgTime:0,    accepted:0, declined:0 },
-  { name:"Ташимов Азамат",     hours:42, delta:174, avgTime:55.7, accepted:2, declined:2 },
-  { name:"Тугелбаев Досбол",   hours:0,  delta:216, avgTime:0,    accepted:0, declined:0 },
-  { name:"Едилов Ерболат",     hours:53, delta:163, avgTime:58.1, accepted:1, declined:4 },
-  { name:"Жарылқасын Қажымұқан", hours:26, delta:190, avgTime:65.9, accepted:1, declined:0 },
-  { name:"Кистаубаева Раушан", hours:39, delta:177, avgTime:49.4, accepted:2, declined:2 },
+  { name:"Есенбек Ернар",      hours:100, delta:116, avgTime:68.9, accepted:3, declined:9 },
+  { name:"Ташимов Бауыржан",   hours:44,  delta:172, avgTime:44.8, accepted:5, declined:2 },
+  { name:"Сарсенбаев Саят",    hours:34,  delta:182, avgTime:60.3, accepted:6, declined:6 },
+  { name:"Ташимов Азамат",     hours:111, delta:105, avgTime:56.0, accepted:8, declined:5 },
+  { name:"Тугелбаев Досбол",   hours:0,   delta:216, avgTime:0,    accepted:0, declined:0 },
+  { name:"Едилов Ерболат",     hours:73,  delta:143, avgTime:62.5, accepted:1, declined:4 },
+  { name:"Жарылқасын Қажымұқан", hours:105, delta:111, avgTime:75.1, accepted:2, declined:0 },
+  { name:"Кистаубаева Раушан", hours:93,  delta:123, avgTime:54.0, accepted:6, declined:3 },
 ].map((d,i) => ({
   ...d,
   accept: (d.accepted+d.declined) > 0 ? Math.round((d.accepted/(d.accepted+d.declined))*100) : null,
